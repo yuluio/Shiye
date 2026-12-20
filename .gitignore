@@ -1,0 +1,31 @@
+/tmp/
+/output/
+.DS_Store
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Local builds, archives and signing material
+/build/
+.build/
+*.app/
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.p12
+*.p8
+*.mobileprovision
+.env
+.env.*
+
+# Notes, personal media and generated output stay outside the repository.
+/Media/
+/Attachments/
+/拾页 */
+*.heic
+*.HEIC
+*.mp4
+*.mov
+*.MOV
+*.pdf
+*.zip
